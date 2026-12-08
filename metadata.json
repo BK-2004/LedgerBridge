@@ -1,0 +1,8 @@
+{
+  "name": "LedgerBridge — TallyPrime & Tally.ERP 9 Ledger Exporter",
+  "description": "Export Normal and Columnar ledgers from TallyPrime and Tally.ERP 9 via local XML server connection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
